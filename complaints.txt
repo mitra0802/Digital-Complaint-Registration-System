@@ -1,0 +1,3 @@
+1001|sita|Street light is not working|Pending
+1002|Shiva|No municipal water supply in ward 5 since yesterday morning|In Progress
+1003|Devi|Garbage bin overflowing on 2nd cross street|Pending
